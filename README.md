@@ -7,6 +7,8 @@ Incluye:
 - **La guía oficial del examen** explicada en español, con un archivo por dominio.
 - **100 preguntas de práctica originales**, con la explicación de cada opción y una lección corta.
 - **17 casos difíciles** marcados con 🔥, donde la opción más tentadora es la incorrecta.
+- **Una metodología de estudio** basada en casos reales y en preguntas que cuestionan tu razonamiento.
+- **Un coach con IA** (skill para Claude y prompt para cualquier IA) que te plantea casos nuevos y te obliga a defender cada decisión.
 - **Material de referencia**: conceptos profundos, palabras gatillo, trampas recurrentes y servicios en alcance.
 
 > ⚠️ **Material no oficial.** No está afiliado a AWS ni contiene preguntas del examen real: todas las preguntas son escenarios escritos para practicar conceptos. Ante cualquier duda técnica, manda la **documentación oficial** ([recursos](referencia/recursos-oficiales.md)). AWS cambia sus servicios con frecuencia, así que confirma lo importante allí.
@@ -30,6 +32,12 @@ Incluye:
 │   └── 01 … 06 (un archivo por dominio, 100 preguntas en total)
 ├── casos-dificiles/
 │   └── README.md                 ← los 17 casos 🔥 y su lección
+├── metodologia/
+│   └── README.md                 ← cómo estudiar con casos reales y preguntas que cuestionan
+├── skills/
+│   ├── README.md                 ← cómo instalar y usar el coach
+│   ├── scs-c03-coach/SKILL.md    ← skill para Claude
+│   └── prompt-coach-scs-c03.md   ← el mismo coach para pegar en otras IAs
 └── referencia/
     ├── el-examen.md              ← formato, perfil, pesos, cambios C02 → C03
     ├── conceptos-profundos.md
@@ -43,10 +51,12 @@ Incluye:
 
 | Si quieres… | Ve a… |
 |---|---|
+| Saber **cómo** estudiar | [metodologia/](metodologia/README.md) |
 | Entender el examen (formato, pesos, novedades) | [referencia/el-examen.md](referencia/el-examen.md) |
 | Estudiar un dominio | [dominios/](dominios/) |
 | Practicar con preguntas | [preguntas/](preguntas/README.md) |
 | Ir directo a las trampas más duras | [casos-dificiles/](casos-dificiles/README.md) |
+| Practicar con un coach de IA que te cuestione | [skills/](skills/README.md) |
 | Repasar la noche anterior | [palabras-gatillo](referencia/palabras-gatillo.md) + [trampas](referencia/trampas-recurrentes.md) |
 | Entender el "por qué" de fondo | [conceptos-profundos](referencia/conceptos-profundos.md) |
 
@@ -94,7 +104,9 @@ Para cada pregunta de práctica, responde en este orden (es el formato de los [c
 ...
 ```
 
-> 💡 **Úsalo con tu propia IA.** Copia la plantilla y pídele a tu asistente que te arme escenarios nuevos con este formato sobre los temas que más te cuestan. Luego verifica sus respuestas en la documentación oficial: la IA también se equivoca.
+> 💡 **Practícalo con IA.** El [coach SCS-C03](skills/README.md) usa este método: te plantea casos originales, te pide los 6 pasos y cuestiona tu respuesta antes de darte el veredicto. Verifica siempre sus datos en la documentación oficial: la IA también se equivoca.
+
+La [metodología completa](metodologia/README.md) explica el ciclo **Entender → Caso → Defensa → Verificar**, las 8 preguntas incómodas que debes hacerte en cada caso, el cuaderno de errores y laboratorios opcionales.
 
 ---
 
@@ -119,7 +131,7 @@ Es un plan exigente, pensado para quien ya tiene experiencia con AWS (por ejempl
 | 8 | Detection | GuardDuty (todas sus protecciones), Security Hub, Security Lake, CloudTrail (org, data events, Lake), destinos de logs · [P1–P20](preguntas/01-detection.md) |
 | 9 | Incident Response | Revocar sesiones, aislamiento, evidencia forense, automatización con EventBridge, FIS, Resilience Hub, ARC · [P21–P34](preguntas/02-incident-response.md) |
 | 10 | Governance | Organizations (todas las políticas), Control Tower, Config, Firewall Manager, Service Catalog, Audit Manager, Artifact · [P90–P100](preguntas/06-security-foundations-and-governance.md) |
-| 11 | Repaso | [Casos difíciles](casos-dificiles/README.md) + [referencia](referencia/) |
+| 11 | Repaso | [Casos difíciles](casos-dificiles/README.md) + [referencia](referencia/) + sesión de "cambia la restricción" con el [coach](skills/README.md) |
 | 12 | Simulacro 1 | El examen de práctica oficial de [AWS Skill Builder](https://skillbuilder.aws/). Anota los aciertos **por dominio** |
 | 13 | Refuerzo | Repasar los 2 dominios más débiles en la documentación y repetir sus preguntas |
 | 14 | Simulacro 2 | Repetir y confirmar el ritmo (~2,5 min por pregunta) |
@@ -140,6 +152,16 @@ Es un plan exigente, pensado para quien ya tiene experiencia con AWS (por ejempl
 - **Términos:** explicación en español, nombres de servicios y términos del examen en inglés.
 
 Si te sirvió, dale una ⭐ al repositorio y compártelo con quien esté preparando el examen.
+
+---
+
+## 👋 Autor
+
+Aprobé el **AWS Certified Security – Specialty (SCS-C03)** y armé esta guía con lo que me sirvió para prepararlo. En TikTok cuento cómo lo preparé y comparto tips de AWS y seguridad en la nube.
+
+- 🎵 TikTok: [@cloudgusto](https://www.tiktok.com/@cloudgusto)
+
+¿Dudas o sugerencias? Abre un *issue* o escríbeme por TikTok.
 
 ---
 
